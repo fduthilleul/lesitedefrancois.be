@@ -1,0 +1,241 @@
+---
+title: "Châteaux de la Loire"
+date: 2026-12-13
+categories: ["Voyages", "Europe"]
+tags: ["France", "Val de Loire", "Châteaux de la Loire", "Amboise", "Renaissance"]
+summary: "Découverte du Val de Loire : pourquoi on parle des « châteaux de la Loire », depuis quand, les plus emblématiques, les villes-clés, et une adresse à Amboise — Le Clos du Château."
+showTableOfContents: true
+markup:
+  tableOfContents:
+    startLevel: 2
+    endLevel: 3
+---
+
+Le **Val de Loire** — longtemps surnommé le « jardin de la France » — concentre une densité exceptionnelle de châteaux, villes historiques et paysages façonnés par le fleuve. L’expression **« châteaux de la Loire »** est avant tout **touristique** : il n’existe pas de liste officielle exhaustive, mais une région où forteresses médiévales puis résidences de plaisance racontent l’histoire royale de France.
+
+## Pourquoi « châteaux de la Loire » ?
+
+Le nom désigne les châteaux situés dans le **Val de Loire** et le long de ses affluents (Cher, Indre, Vienne…), principalement entre **Sully-sur-Loire** et **Chalonnes-sur-Loire**.
+
+Deux raisons expliquent cette concentration :
+
+- **Moyen Âge** — la région est un enjeu stratégique (comtes de Blois et d’Anjou, puis guerre de Cent Ans). On y bâtit d’abord des **forteresses**.
+- **Renaissance (XVe–XVIe s.)** — la cour des rois de France s’installe durablement dans la région (Charles VII, Louis XI font de **Tours** une capitale de fait). Après les campagnes d’Italie, rois et grands seigneurs font **reconstruire ou remanier** ces places fortes en châteaux de plaisance, souvent en **tuffeau**, avec jardins et parcs de chasse. Léonard de Vinci, invité par François Ier, séjourne au **Clos Lucé** (Amboise) jusqu’à sa mort en 1519.
+
+En **2000**, le Val de Loire est inscrit au **patrimoine mondial de l’UNESCO** — non château par château, mais comme **paysage culturel** (villes, monuments, terres cultivées le long du fleuve).
+
+## Depuis quand ? Le plus ancien
+
+Beaucoup de « châteaux de la Loire » que l’on visite aujourd’hui ont une **âme Renaissance**, mais des racines **médiévales**.
+
+Parmi les plus anciens vestiges : le **donjon de Langeais**, daté des environs de l’**an mil** (souvent associé à la forteresse élevée après la conquête de Langeais par **Foulques Nerra**, comte d’Anjou, en **994**). Il est régulièrement présenté comme l’un des **plus anciens donjons de pierre** encore visibles en France. Le château « Renaissance » actuel de Langeais, lui, date surtout du **XVe siècle** (Louis XI).
+
+D’autres sites majeurs ont aussi une longue histoire militaire avant leur transformation : **Loches**, **Chinon**, **Angers**, **Amboise**…
+
+## Les châteaux emblématiques
+
+Aperçu rapide — cliquer un nom dans le **sommaire** (ou dans le tableau) pour aller directement à la fiche.
+
+| Château | En une ligne |
+| --- | --- |
+| [Chambord](#chambord) | Le plus grand ; François Ier ; escalier à double hélice |
+| [Chenonceau](#chenonceau) | Jeté sur le Cher ; le « château des Dames » |
+| [Amboise](#amboise) | Château royal ; tombeau de Léonard |
+| [Clos Lucé](#clos-luce) | Dernière demeure de Léonard de Vinci |
+| [Blois](#blois) | Quatre ailes, quatre époques ; assassinat des Guise |
+| [Villandry](#villandry) | Jardins Renaissance recomposés au XXe s. |
+| [Azay-le-Rideau](#azay-le-rideau) | Joyau Renaissance sur l’Indre |
+| [Cheverny](#cheverny) | Intérieurs exceptionnels ; modèle de Moulinsart |
+| [Chaumont-sur-Loire](#chaumont-sur-loire) | Domaine + Festival international des jardins |
+| [Langeais](#langeais) | Donjon de l’an mil ; mariage Charles VIII / Anne de Bretagne |
+| [Saumur](#saumur) | Forteresse dominant la Loire |
+| [Angers](#angers) | Château des ducs d’Anjou ; tenture de l’Apocalypse |
+| [Chinon](#chinon) | Forteresse Plantagenêt ; Jeanne d’Arc et Charles VII |
+
+À faire selon le rythme : **2 à 3 châteaux par jour** maximum — les intérieurs et jardins prennent du temps.
+
+### Chambord {#chambord}
+
+François Ier lance le chantier en **1519** : pavillon de chasse devenu le plus vaste château de la Loire, au milieu d’un domaine forestier immense. L’escalier à **double hélice** — deux personnes peuvent monter sans se croiser — est souvent rapproché des idées de Léonard de Vinci, mort la même année à Amboise.
+
+- **Anecdote** — François Ier n’y séjourne que peu : Chambord est autant un manifeste de pouvoir qu’une résidence.
+- **Événements** — expositions, concerts, brame du cerf en automne, animations de Noël ; jardins à la française recomposés (rouverts en 2017).
+- **Site web** : [chambord.org](https://www.chambord.org/) • **Instagram** : <a href="https://www.instagram.com/chateaudechambord/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Chenonceau {#chenonceau}
+
+Chef-d’œuvre de la Renaissance jeté sur le **Cher**, surnommé le « château des Dames » : Thomas Bohier et son épouse Katherine Briçonnet le font bâtir au début du XVIe s., puis **Diane de Poitiers** l’embellit (jardin, pont sur le Cher) avant que **Catherine de Médicis**, veuve d’Henri II, ne le lui reprenne en **1560** en échange de Chaumont.
+
+- **Anecdote** — pendant la Seconde Guerre mondiale, le Cher marquait la ligne de démarcation : le château avait une entrée en zone libre et une autre en zone occupée.
+- **Événements** — ouvert toute l’année ; jardins, atelier floral, nocturnes / illuminations selon la saison.
+- **Site web** : [chenonceau.com](https://www.chenonceau.com/) • **Instagram** : <a href="https://www.instagram.com/chateau_chenonceau/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Amboise {#amboise}
+
+Palais royal dominant la Loire, favori de **Charles VIII** et de **François Ier**, qui y font venir artistes et artisans d’Italie. La chapelle Saint-Hubert abrite le **tombeau de Léonard de Vinci**.
+
+- **Anecdote** — en **1534**, l’« affaire des placards » : des tracts contre la messe apparaissent jusque sur la porte de la chambre de François Ier ici — tournant vers la répression du protestantisme. En **1560**, la **conjuration d’Amboise** (tentative huguenote contre les Guise) se termine en sang dans et autour du château.
+- **Événements** — spectacles et nocturnes selon la saison (voir le site).
+- **Site web** : [chateau-amboise.com](https://www.chateau-amboise.com/) • **Instagram** : <a href="https://www.instagram.com/chateau_amboise/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Clos Lucé {#clos-luce}
+
+À quelques minutes à pied du château royal, le Clos Lucé (alors « Cloux ») est offert par François Ier à **Léonard de Vinci**, qui y vit de **1516** à sa mort en **1519**. Aujourd’hui : demeure, parc culturel et maquettes d’inventions.
+
+- **Anecdote** — un souterrain aurait relié le Clos Lucé au château royal pour que le roi rende visite à Léonard — la légende circule encore, même si le passage n’est plus accessible au public.
+- **Événements** — expositions, Noël au Clos Lucé, ateliers famille.
+- **Site web** : [vinci-closluce.com](https://www.vinci-closluce.com/) • **Instagram** : <a href="https://www.instagram.com/chateauclosluce/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Blois {#blois}
+
+Résidence royale au cœur de la ville : **quatre ailes, quatre époques** (médiévale, Louis XII, François Ier, Gaston d’Orléans). L’escalier à vis extérieur de l’aile François Ier est l’un des symboles de la Renaissance française.
+
+- **Anecdote** — le **23 décembre 1588**, Henri III fait assassiner le **duc de Guise** dans le château, puis son frère le cardinal le lendemain — coup de théâtre des guerres de Religion.
+- **Événements** — **son et lumière** en soirée (saison) ; Noël au château ; visites insolites.
+- **Site web** : [chateaudeblois.fr](https://www.chateaudeblois.fr/) • **Instagram** : <a href="https://www.instagram.com/chateaudeblois/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Villandry {#villandry}
+
+Jean Le Breton, secrétaire des Finances de François Ier, transforme une forteresse médiévale à partir des **années 1530**. Ce qui fait la renommée du lieu aujourd’hui, ce sont les **jardins** redessinés au début du **XXe siècle** par Joachim Carvallo, dans l’esprit de la Renaissance.
+
+- **Anecdote** — le « jardin d’amour » compose des motifs de buis qui racontent les formes de l’amour (tendre, passionné, volage, tragique) — un coup d’œil depuis la terrasse du château suffit à le lire.
+- **Événements** — **Nuits des Mille Feux** (jardins illuminés, été) ; Noël au château.
+- **Site web** : [chateauvillandry.fr](https://www.chateauvillandry.fr/) • **Instagram** : <a href="https://www.instagram.com/chateauvillandry/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Azay-le-Rideau {#azay-le-rideau}
+
+Joyau Renaissance édifié sous François Ier par le financier **Gilles Berthelot**, presque entièrement entouré par l’**Indre**. Confisqué un temps par le roi, il passe ensuite entre plusieurs mains avant d’être classé et ouvert au public (Centre des monuments nationaux).
+
+- **Anecdote** — Balzac, qui connaissait bien la Touraine, y voyait « un diamant taillé à facettes serti par l’Indre ».
+- **Événements** — expositions temporaires ; Noël au pays des châteaux.
+- **Site web** : [azay-le-rideau.fr](https://www.azay-le-rideau.fr/) • **Instagram** : <a href="https://www.instagram.com/chateauazaylerideau/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Cheverny {#cheverny}
+
+Château familial habité depuis plus de **six siècles** par la même lignée (aujourd’hui famille de Vibraye). Les intérieurs sont parmi les mieux conservés et meublés du Val de Loire.
+
+- **Anecdote** — Hergé s’en est inspiré pour le **château de Moulinsart** dans Tintin (en simplifiant les deux tours d’extrémité) ; une expo Tintin / Moulinsart se visite sur place.
+- **Événements** — domaine ouvert toute l’année ; meute de chiens de chasse toujours présente ; jardins et décos de Noël.
+- **Site web** : [chateau-cheverny.fr](https://www.chateau-cheverny.fr/) • **Instagram** : <a href="https://www.instagram.com/chateaucheverny/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Chaumont-sur-Loire {#chaumont-sur-loire}
+
+Forteresse des Amboise reconstruite après que Louis XI l’eut fait raser en **1465** (punition de Pierre d’Amboise). En **1560**, Catherine de Médicis l’impose à Diane de Poitiers en échange de Chenonceau. Domaine devenu centre culturel de rencontre.
+
+- **Anecdote** — Diane, forcée d’abandonner Chenonceau, laisse pourtant ses emblèmes sur le chemin de ronde de Chaumont — petite revanche sculptée dans la pierre.
+- **Événements** — **Festival international des jardins** (chaque année, typiquement avril → octobre ; nocturnes en été) ; saison d’art dans le domaine.
+- **Site web** : [domaine-chaumont.fr](https://www.domaine-chaumont.fr/) • **Instagram** : <a href="https://www.instagram.com/domainedechaumontsurloire/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Langeais {#langeais}
+
+Vers l’**an mil**, Foulques Nerra fait fortifier Langeais : le **donjon** comptant parmi les plus anciens de pierre encore visibles en France. Face à ces ruines, Louis XI fait bâtir au **XVe siècle** le château fort actuel. Propriété de l’Institut de France.
+
+- **Anecdote** — le **6 décembre 1491**, mariage secret de **Charles VIII** et **Anne de Bretagne** ici : un des tournants de l’union de la Bretagne à la France. On peut voir une évocation de la cérémonie dans les salles.
+- **Événements** — ouvert toute l’année ; Noël au pays des châteaux ; parc et collections de tapisseries.
+- **Site web** : [chateau-de-langeais.com](https://chateau-de-langeais.com/) • **Instagram** : <a href="https://www.instagram.com/chateaudelangeais/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Saumur {#saumur}
+
+Forteresse dominante sur l’éperon au-dessus de la Loire et du Thouet, liée aux comtes puis ducs d’Anjou ; visage actuel surtout médiéval / fin Moyen Âge. La ville est aussi celle du **Cadre Noir** et des caves.
+
+- **Anecdote** — l’enluminure des *Très Riches Heures du duc de Berry* (mois de septembre) montre le château de Saumur tel qu’on l’imaginait au XVe siècle — une des images les plus célèbres du Val.
+- **Événements** — expositions au château ; en ville, calendrier du Cadre Noir / carrousel selon la saison.
+- **Site web** : [chateau-saumur.fr](https://www.chateau-saumur.fr/) • **Instagram** : <a href="https://www.instagram.com/chateaudesaumur/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Angers {#angers}
+
+Château des ducs d’Anjou : enceinte de **17 tours** en schiste et tuffeau, commencée sous Louis IX (Saint Louis) au XIIIe s. À l’intérieur, la **tenture de l’Apocalypse** (fin XIVe s.) — l’une des plus grandes séries de tapisseries médiévales conservées au monde.
+
+- **Anecdote** — la tenture, commandée par Louis Ier d’Anjou, faisait à l’origine près de **140 m** de long ; on en conserve encore une centaine de mètres exposés dans une galerie dédiée.
+- **Événements** — expositions, nocturnes et animations estivales (voir le site CMN).
+- **Site web** : [chateau-angers.fr](https://www.chateau-angers.fr/) • **Instagram** : <a href="https://www.instagram.com/chateau_angers/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Chinon {#chinon}
+
+Forteresse royale au-dessus de la Vienne, place forte des **Plantagenêt** puis de Charles VII pendant la guerre de Cent Ans. C’est ici que **Jeanne d’Arc** rencontre le dauphin en **mars 1429**, avant le départ vers Orléans.
+
+- **Anecdote** — la légende veut que Jeanne ait reconnu Charles VII parmi ses courtisans sans l’avoir jamais vu — scène souvent racontée dans la salle du château, même si les historiens discutent les détails.
+- **Événements** — spectacles, nocturnes et animations selon la saison (forteresse-musée).
+- **Site web** : [forteressechinon.fr](https://forteressechinon.fr/) • **Instagram** : <a href="https://www.instagram.com/forteressechinon/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+## Principales villes
+
+Aperçu rapide — cliquer un nom dans le **sommaire** (ou dans le tableau) pour aller à la fiche.
+
+| Ville | En une ligne |
+| --- | --- |
+| [Tours](#ville-tours) | Cœur du Val ; base pratique (gare, voiture) |
+| [Orléans](#ville-orleans) | Porte est ; Jeanne d’Arc ; cathédrale Sainte-Croix |
+| [Blois](#ville-blois) | Château en centre-ville ; étape Chambord / Cheverny |
+| [Amboise](#ville-amboise) | Château + Clos Lucé à pied ; échelle humaine |
+| [Saumur](#ville-saumur) | Château, caves, Cadre Noir ; porte de l’Anjou |
+| [Chinon](#ville-chinon) | Forteresse et vieille ville ; vins de Chinon |
+| [Angers](#ville-angers) | Capitale de l’Anjou ; tenture de l’Apocalypse |
+
+### Tours {#ville-tours}
+
+Longtemps capitale de fait du royaume sous **Louis XI**, Tours reste le carrefour du Val de Loire : gare TGV, locations de voiture, restos. Le centre conserve la mémoire de **saint Martin** (basilique) et la cathédrale **Saint-Gatien** ; le vieux Tours autour de la **place Plumereau** concentre colombages et terrasses.
+
+- **Anecdote** — on appelle souvent la Touraine le « jardin de la France » : l’expression colle encore quand on flâne entre Loire, marchés et ruelles du vieux Tours.
+- **Événements** — **Tours d’été** (théâtre de rue, juillet–août) ; agenda culturel toute l’année (voir l’office de tourisme).
+- **Site web** : [tours-tourisme.fr](https://www.tours-tourisme.fr/) • **Instagram** : <a href="https://www.instagram.com/tours_tourisme/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Orléans {#ville-orleans}
+
+Porte est du Val, sur la Loire, Orléans est la « cité johannique » : en **1429**, **Jeanne d’Arc** contribue à lever le siège anglais (entrée dans la ville le **29 avril**, levée le **8 mai**). La cathédrale **Sainte-Croix** domine le centre ; la ville est aussi une bonne base vers les châteaux du Loiret.
+
+- **Anecdote** — chaque année, les fêtes johanniques rejouent cette mémoire depuis des siècles — l’une des plus anciennes manifestations traditionnelles de France, reconnue au patrimoine culturel immatériel.
+- **Événements** — **Fêtes de Jeanne d’Arc** (environ **29 avril → 8 mai**) ; **Festival de Loire** (tous les deux ans, en septembre, bateaux traditionnels sur les quais).
+- **Site web** : [tourisme-orleansmetropole.com](https://www.tourisme-orleansmetropole.com/) • **Instagram** : <a href="https://www.instagram.com/orleansvaldeloiretourisme/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Blois {#ville-blois}
+
+Ville royale à taille humaine : le **château** est en plein centre, face à la **Maison de la Magie**. Bonne étape entre **Chambord**, **Cheverny** et **Chaumont**, avec un centre piéton agréable en descente vers la Loire.
+
+- **Anecdote** — **Jean-Eugène Robert-Houdin**, père de la magie moderne, est natif de Blois : la Maison de la Magie, juste en face du château, lui rend hommage (dragons animés en façade inclus).
+- **Événements** — **son et lumière** au château (saison) ; **Rendez-vous de l’Histoire** (octobre) — grand festival d’histoire contemporaine.
+- **Site web** : [bloischambord.com](https://www.bloischambord.com/) • **Instagram** : <a href="https://www.instagram.com/bloischambord/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Amboise {#ville-amboise}
+
+Petite ville royale sur la Loire : château, Clos Lucé, ruelles et quais se font à pied. Idéale pour un séjour « un pied dans les châteaux, un pied en terrasse ». À proximité : **Pagode de Chanteloup**, **Château Gaillard**, et **Chenonceau** à une vingtaine de kilomètres.
+
+- **Anecdote** — François Ier installe Léonard au Clos Lucé pour l’avoir près de la cour : aujourd’hui on enchaîne encore château royal et Clos Lucé en une même matinée.
+- **Événements** — illuminations et Noël dans les châteaux ; spectacles / nocturnes selon la saison (voir l’OT).
+- **Site web** : [amboise-valdeloire.com](https://amboise-valdeloire.com/) • **Instagram** : <a href="https://www.instagram.com/amboisetourisme/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Saumur {#ville-saumur}
+
+Porte ouest vers l’Anjou : château sur l’éperon, caves de tuffeau, vignoble (dont le Saumur-Champigny) et prestige du **Cadre Noir**. Autour : villages troglodytiques et abbaye de **Fontevraud** à proximité.
+
+- **Anecdote** — sous la ville et dans les falaises, d’anciennes carrières de tuffeau sont devenues caves, champignonnières ou habitations — le Saumurois est l’un des hauts lieux du monde troglodytique.
+- **Événements** — **Carrousel de Saumur** (spectacle équestre / militaire, calendrier annuel) ; **Grandes Tablées du Saumur-Champigny** ; Festivini / Nuit de la Bulle (voir l’OT).
+- **Site web** : [ot-saumur.fr](https://www.ot-saumur.fr/) • **Instagram** : <a href="https://www.instagram.com/saumurvaldeloire/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Chinon {#ville-chinon}
+
+Vieille ville au pied de la forteresse, le long de la Vienne : ruelles, maisons de tuffeau, quais. Capitale des vins de **Chinon** (cabernet franc) et terre de **Rabelais** (La Devinière n’est pas loin).
+
+- **Anecdote** — c’est à Chinon que Jeanne d’Arc rencontre le dauphin Charles en **1429** — la ville aime rappeler qu’ici commence le retournement de la guerre de Cent Ans.
+- **Événements** — animations à la forteresse ; festivals et concerts locaux (agenda OT Azay-Chinon).
+- **Site web** : [azay-chinon-valdeloire.com](https://www.azay-chinon-valdeloire.com/) • **Instagram** : <a href="https://www.instagram.com/azaychinonvaldeloire_tourisme/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+### Angers {#ville-angers}
+
+Capitale historique de l’Anjou, au confluent de la Maine et près de la Loire. Le château des ducs abrite la **tenture de l’Apocalypse** ; le centre (dont le quartier de la Doutre) mêle ardoise, tuffeau et vie de cité étudiante.
+
+- **Anecdote** — les toits d’ardoise ont valu à Angers le surnom de « ville noire » — un contraste saisissant avec le tuffeau blond des châteaux de Touraine.
+- **Événements** — **Festival d’Anjou** (théâtre, juin) ; **Accroche-Cœurs** (arts de rue, septembre) ; **Premiers Plans** (cinéma, janvier).
+- **Site web** : [destination-angers.com/tourisme](https://www.destination-angers.com/tourisme/) • **Instagram** : <a href="https://www.instagram.com/destinationangers/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
+
+## Hôtels / maisons d’hôtes
+
+- **Le Clos du Château** (Amboise) — à ~150 m du château royal · [clos-du-chateau.com](https://www.clos-du-chateau.com/)
+- **La Maison d'Amboise** — à ~700 m du château, parking privé · [maisondamboise.fr](https://maisondamboise.fr/)
+
+## À compléter
+
+- Itinéraire jour par jour
+- Autres hébergements (Blois, Tours, Saumur…)
+- Restaurants testés
+- Liens utiles (pass châteaux, vélo Loire à Vélo, horaires)
