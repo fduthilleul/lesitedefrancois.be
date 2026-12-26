@@ -234,9 +234,9 @@ Capitale historique de l’Anjou, au confluent de la Maine et près de la Loire.
 
 ### Noël au Pays des Châteaux
 
-Les décors de Noël dans ces cadres somptueux ont clairement changé la donne : l’opération [Noël au Pays des Châteaux](https://www.tourainevaldeloire.com/agenda/temps-forts/noel-au-pays-des-chateaux/) attire de plus en plus de monde — **~203 000** visiteurs en **2025** sur les sites partenaires, contre **~58 000** en **2015** (environ **×3,5** en dix ans).
+Les décors de Noël dans ces cadres somptueux ont clairement changé la donne : [Noël au Pays des Châteaux](https://www.tourainevaldeloire.com/agenda/temps-forts/noel-au-pays-des-chateaux/) attire de plus en plus de monde — **~203 000** visiteurs en **2025** sur les châteaux de l’opération, contre **~58 000** en **2015** (environ **×3,5** en dix ans).
 
-**10e édition** : du **28 novembre 2026** au **3 janvier 2027**. Sept châteaux de Touraine, sept thèmes :
+**10e édition** : du **28 novembre 2026** au **3 janvier 2027**. Sept châteaux en Indre-et-Loire, sept thèmes :
 
 | Château | Thème 2026 |
 | --- | --- |
@@ -248,9 +248,9 @@ Les décors de Noël dans ces cadres somptueux ont clairement changé la donne :
 | Loches | La Belle et la Bête |
 | Villandry | La nature s’invite au château |
 
-Chambord et Cheverny ne sont pas dans cette opération Touraine (Loir-et-Cher), mais ils ont aussi leurs décors de Noël — chez nous : **Gargantua** à Chambord, illuminations à Cheverny.
+**Chambord** et **Cheverny** (Loir-et-Cher) ne font pas partie de cette opération, mais ils ont aussi leurs décors de Noël — **Gargantua** à Chambord, illuminations à Cheverny.
 
-À regarder sur les **agendas** de chaque château (et la page Touraine) : nocturnes, soirées thématiques, ateliers, dégustations œnologiques, masterclass florales… beaucoup d’animations se réservent.
+À regarder sur l’**agenda** de chaque château (et sur la [page de l’événement](https://www.tourainevaldeloire.com/agenda/temps-forts/noel-au-pays-des-chateaux/)) : nocturnes, soirées thématiques, ateliers, dégustations œnologiques, masterclass florales… beaucoup d’animations se réservent.
 
 ### Jour 1 : Amboise — château royal & Clos Lucé
 
@@ -260,18 +260,57 @@ Pour se réveiller : le [Mood Café Atelier](https://www.mood-cafe-atelier.com/)
 
 Ensuite, direction le château à pied, via les petites rues. On rentre dans la vieille ville en passant sous le porche : au pied du château, quelques sapins et cadeaux — l’occasion de photos — puis on monte jusqu’à l’entrée. Histopad gratuit (tablette pour la visite en autonomie). On avait pris la visite guidée **« Noël des animaux »**, le thème de Noël de cette année (le château change de thème chaque année).
 
+{{< gallery >}}
+  {{< figure src="images/amboise-chapelle-st-hubert-exterieur.jpeg" alt="Chapelle Saint-Hubert, extérieur" caption="Chapelle Saint-Hubert — extérieur" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-chapelle-st-hubert.jpeg" alt="Portail de la chapelle Saint-Hubert" caption="Portail — scène de saint Hubert" figureClass="grid-w50" >}}
+{{< /gallery >}}
+
 Départ dans la **chapelle Saint-Hubert** : crèche napolitaine et tombe de Léonard. Dans la pierre de **tuffeau**, les frises sous la voûte fourmillent de petits animaux — serpents et singes mêlés aux rinceaux (parfois une petite scène, comme un serpent et une grenouille), grenouilles, salamandres, insectes, oiseaux… Clin d’œil à saint Hubert : bois de cerf sur la flèche, scène de chasse / conversion sur le linteau d’entrée, gargouilles.
+
+{{< gallery >}}
+  {{< figure src="images/amboise-creche-napolitaine.jpeg" alt="Crèche napolitaine" caption="Crèche napolitaine" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-tombe-leonard.jpeg" alt="Tombe de Léonard de Vinci" caption="Tombe de Léonard de Vinci" figureClass="grid-w50" >}}
+{{< /gallery >}}
 
 La visite guidée dure environ **1 h 30** — très intéressante. Deux histoires marquantes :
 
 - **Zarafa** — Attention au raccourci fréquent : la girafe offerte en **1826** par Méhémet Ali à **Charles X** (débarquée à Marseille, puis **880 km** à pied vers Paris via Lyon et Auxerre) **n'est jamais passée par Amboise**. Le lien vient d'un **hommage récent** pour le bicentenaire (**1826–2026**) : une sculpture monumentale (~**600 kg**, François Sueur et Jérôme Garreau) installée au château pour les fêtes de fin d'année. Amboise a déjà les girafes en métal de **Fred Chabot** sur le quai Charles-de-Gaulle — ce qui entretient la confusion.
 - **François Ier et le sanglier** — Une sculpture métallique de sanglier fait partie de la mise en scène animalière. Elle rappelle un épisode de **1515** à Amboise : lors des noces du duc de Lorraine, un sanglier lâché dans la cour pour divertir l'assemblée s'échappe, sème la panique dans le palais, et le jeune **François Ier** l'affronte et le tue d'un coup d'épée devant la cour.
 
-Après : déambulation dans les jardins, le buste de Léonard de Vinci, les jardins napolitains, puis retour en centre-ville.
+{{< gallery >}}
+  {{< figure src="images/amboise-girafe.jpeg" alt="Sculpture de girafe" caption="Girafe" figureClass="grid-w33" >}}
+  {{< figure src="images/amboise-girafe-spain.jpeg" alt="Sculpture de girafe" caption="Girafe" figureClass="grid-w33" >}}
+  {{< figure src="images/amboise-cerf.jpeg" alt="Sculpture de cerf" caption="Cerf" figureClass="grid-w33" >}}
+  {{< figure src="images/amboise-autruche.jpeg" alt="Sculpture d'autruche" caption="Autruche" figureClass="grid-w33" >}}
+  {{< figure src="images/amboise-flamands.jpeg" alt="Flamants" caption="Flamants" figureClass="grid-w33" >}}
+  {{< figure src="images/amboise-rat-debout.jpeg" alt="Rat debout" caption="Rat" figureClass="grid-w33" >}}
+{{< /gallery >}}
+
+Décors de Noël dans les salles :
+
+{{< gallery >}}
+  {{< figure src="images/amboise-cheminee.jpeg" alt="Cheminée décorée avec bûche" caption="Cheminée" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-cheminee-sapins.jpeg" alt="Cheminée et sapins" caption="Cheminée et sapins" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-sapin-suspendu.jpeg" alt="Sapin suspendu" caption="Sapin suspendu" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-decoration.jpeg" alt="Décoration de Noël" caption="Décoration" figureClass="grid-w50" >}}
+{{< /gallery >}}
+
+Après : déambulation dans les jardins, le buste de Léonard de Vinci, les jardins napolitains.
+
+{{< gallery >}}
+  {{< figure src="images/amboise-jardins.jpeg" alt="Jardins du château d'Amboise" caption="Jardins — vue sur le château et la Loire" figureClass="grid-w50" >}}
+  {{< figure src="images/amboise-tour-hertault.jpeg" alt="Tour Hertault" caption="Fin de visite — tour Hertault" figureClass="grid-w50" >}}
+{{< /gallery >}}
+
+Puis retour en centre-ville.
 
 On prend possession de l’appartement **une heure avant** le check-in officiel : le **Logis Ambacia** — voir [hébergements](#hebergements).
 
 Une fois installés, direction le **Clos Lucé** pour une visite guidée à **16 h**. Un peu en avance : premier tour dans les jardins, puis visite guidée (~1 h) dans les pièces du Clos Lucé.
+
+Parmi les sujets marquants : le projet de **palais royal et de ville idéale à Romorantin** (1516–1519), que Léonard dessine pour François Ier — la mère du roi y avait un château. Palais grandiose, quartier pour loger la cour, innovations (escaliers à double / quadruple révolution, écuries…), idée d’en faire une « nouvelle Rome », avec canaux / écluses et assèchement des marais de Sologne. Projet laissé inachevé à sa mort (**2 mai 1519**) ; François Ier se tourne ensuite vers **Chambord** (dont le plan centré et l’escalier à double hélice sont souvent rapprochés des idées de Léonard).
+
+Sur place, dans les galeries : infos, dessins (fac-similés), **reconstitution 3D** du palais ; en salle multimédia, un jeu immersif permet de **survoler Romorantin** à bord d’un ornithoptère. Brochure du château : [PDF](brochure-chateau-du-clos-luce-FR.pdf).
 
 Ensuite, direction **Tours** pour les **marchés de Noël** — trois sites un peu dispersés dans le centre :
 
@@ -291,7 +330,7 @@ Ensuite, visite autonome du château. Amusement possible : se croiser… ou pas�
 
 Ensuite, direction **Cheverny** — château familial habité depuis plus de **six siècles** (famille de Vibraye), intérieurs parmi les mieux conservés du Val. Hergé s’en est inspiré pour **Moulinsart** (Tintin) ; expo *Les Secrets de Moulinsart* sur place. En saison, décors et illuminations de Noël dans le château et les jardins.
 
-Soirée au **marché de Noël de Blois** (village / *Des Lyres d’hiver*, côté château). On se gare au **parking de la bibliothèque** (Abbé-Grégoire / Halle aux Grains, place Jean Jaurès).
+Soirée à Blois pour [*Des Lyres d’hiver*](https://hiver.blois.fr/) — village de Noël et carrousel **place du Château**, grande roue… On se gare au **parking de la bibliothèque** (Abbé-Grégoire / Halle aux Grains, place Jean Jaurès).
 
 ### Jour 3 : Chenonceau — puis retour
 
@@ -317,7 +356,7 @@ Puis retour — histoire de préparer le réveillon.
 
 ## À compléter
 
-- Détails Clos Lucé (visite guidée)
+- Autres détails Clos Lucé si besoin
 - Autres hébergements (Blois, Tours, Saumur…)
 - Restaurants testés
 - Liens utiles (pass châteaux, vélo Loire à Vélo, horaires)

@@ -62,10 +62,39 @@
   </div>
   {{ if not .Site.Params.disableImageZoom | default true }}
     <script>
-      mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
+      // medium-zoom + Packery (galeries) se marchent dessus → zoom tronqué.
+      // Hors galerie : medium-zoom ; en galerie : lightbox object-fit:contain.
+      mediumZoom(document.querySelectorAll("img:not(.nozoom):not(.gallery img)"), {
         margin: 24,
-        background: "rgba(0,0,0,0.5)",
+        background: "rgba(0,0,0,0.85)",
         scrollOffset: 0,
+      });
+      document.querySelectorAll(".gallery img:not(.nozoom)").forEach((img) => {
+        img.style.cursor = "zoom-in";
+        img.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const src = img.getAttribute("data-zoom-src") || img.currentSrc || img.src;
+          const overlay = document.createElement("div");
+          overlay.setAttribute("role", "dialog");
+          overlay.style.cssText =
+            "position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;cursor:zoom-out;padding:24px;";
+          const full = document.createElement("img");
+          full.src = src;
+          full.alt = img.alt || "";
+          full.style.cssText = "max-width:100%;max-height:100%;object-fit:contain;border-radius:0.375rem;";
+          overlay.appendChild(full);
+          const close = () => {
+            overlay.remove();
+            document.removeEventListener("keydown", onKey);
+          };
+          const onKey = (ev) => {
+            if (ev.key === "Escape") close();
+          };
+          overlay.addEventListener("click", close);
+          document.addEventListener("keydown", onKey);
+          document.body.appendChild(overlay);
+        });
       });
     </script>
   {{ end }}
