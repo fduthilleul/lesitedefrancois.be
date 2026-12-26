@@ -32,6 +32,6 @@ I had tickets to see them at La Madeleine (Lille) on December 16, 2022 — but t
 I finally got to see them live at the **Ancienne Belgique** (AB, Brussels) on December 8, 2025, with Elvis Black Star as the opening act. The energy on stage is exactly what you'd expect from Skip the Use — impossible to stand still.
 
 **Upcoming dates:**
-- **L'Aéronef, Lille** — January 22, 2027 (one of my favourite venues)
+- **L'Aéronef, Lille** — January 22, 2027, with [MDNS](/en/sorties/musique/mdns/) opening (one of my favourite venues)
 - **Sceneo, Longuenesse** — January 23, 2027
 - **Cirque Royal, Brussels** — February 12, 2027

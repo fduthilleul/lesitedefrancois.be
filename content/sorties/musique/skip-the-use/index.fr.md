@@ -32,5 +32,5 @@ J'ai finalement pu assister à leur concert à l'**Ancienne Belgique** (AB, Brux
 J'avais pris des tickets pour les voir à La Madeleine (Bruxelles) le 16 décembre 2022 — concert finalement annulé. Grosse déception à l'époque...
 
 **Prochaines dates à ne pas manquer :**
-- **L'Aéronef, Lille** — 22 janvier 2027 (une de mes salles préférées)
+- **L'Aéronef, Lille** — 22 janvier 2027, avec [MDNS](/sorties/musique/mdns/) en première partie (une de mes salles préférées)
 - **Cirque Royal, Bruxelles** — 12 février 2027

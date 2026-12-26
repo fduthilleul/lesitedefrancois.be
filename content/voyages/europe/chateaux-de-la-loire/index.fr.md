@@ -2,8 +2,8 @@
 title: "Châteaux de la Loire"
 date: 2026-12-13
 categories: ["Voyages", "Europe"]
-tags: ["France", "Val de Loire", "Châteaux de la Loire", "Amboise", "Renaissance"]
-summary: "Découverte du Val de Loire : pourquoi on parle des « châteaux de la Loire », depuis quand, les plus emblématiques, les villes-clés, et une adresse à Amboise — Le Clos du Château."
+tags: ["France", "Val de Loire", "Châteaux de la Loire", "Amboise", "Renaissance", "2026"]
+summary: "Découverte du Val de Loire : pourquoi on parle des « châteaux de la Loire », les plus emblématiques, les villes-clés — et un séjour de 3 jours à Amboise (décembre 2026)."
 showTableOfContents: true
 markup:
   tableOfContents:
@@ -228,14 +228,96 @@ Capitale historique de l’Anjou, au confluent de la Maine et près de la Loire.
 - **Événements** — **Festival d’Anjou** (théâtre, juin) ; **Accroche-Cœurs** (arts de rue, septembre) ; **Premiers Plans** (cinéma, janvier).
 - **Site web** : [destination-angers.com/tourisme](https://www.destination-angers.com/tourisme/) • **Instagram** : <a href="https://www.instagram.com/destinationangers/" style="color:#E4405F" aria-label="Instagram">{{< icon "instagram" >}}</a>
 
-## Hôtels / maisons d’hôtes
+## Le séjour — décembre 2026
 
+**3 jours / 2 nuits** : départ le **dimanche 20 décembre**, retour le **22** — histoire de pouvoir préparer le réveillon de Noël.
+
+### Noël au Pays des Châteaux
+
+Les décors de Noël dans ces cadres somptueux ont clairement changé la donne : l’opération [Noël au Pays des Châteaux](https://www.tourainevaldeloire.com/agenda/temps-forts/noel-au-pays-des-chateaux/) attire de plus en plus de monde — **~203 000** visiteurs en **2025** sur les sites partenaires, contre **~58 000** en **2015** (environ **×3,5** en dix ans).
+
+**10e édition** : du **28 novembre 2026** au **3 janvier 2027**. Sept châteaux de Touraine, sept thèmes :
+
+| Château | Thème 2026 |
+| --- | --- |
+| Amboise | Le Noël royal des animaux |
+| Azay-le-Rideau | Les saveurs de la haute pâtisserie |
+| Chenonceau | Noëls & traditions du monde |
+| Chinon | Noël au pays des fées |
+| Langeais | Noël musical et féérique |
+| Loches | La Belle et la Bête |
+| Villandry | La nature s’invite au château |
+
+Chambord et Cheverny ne sont pas dans cette opération Touraine (Loir-et-Cher), mais ils ont aussi leurs décors de Noël — chez nous : **Gargantua** à Chambord, illuminations à Cheverny.
+
+À regarder sur les **agendas** de chaque château (et la page Touraine) : nocturnes, soirées thématiques, ateliers, dégustations œnologiques, masterclass florales… beaucoup d’animations se réservent.
+
+### Jour 1 : Amboise — château royal & Clos Lucé
+
+Réveil à **5 h**, petit-déjeuner, puis route vers **5 h 45**. Arrivée à Amboise vers **10 h 30**. On se gare au **parking Richelieu** : le dernier (au fond) a souvent de la place ; autre option, le **parking Saint-Thomas**.
+
+Pour se réveiller : le [Mood Café Atelier](https://www.mood-cafe-atelier.com/), tenu par une Lilloise exilée à Amboise — atelier céramique, belle déco, une table ou deux pour ceux qui ne font pas l’atelier. Café latte, chocolat chaud, brownie, cookie ; ambiance colorée, halte relaxante pour démarrer.
+
+Ensuite, direction le château à pied, via les petites rues. On rentre dans la vieille ville en passant sous le porche : au pied du château, quelques sapins et cadeaux — l’occasion de photos — puis on monte jusqu’à l’entrée. Histopad gratuit (tablette pour la visite en autonomie). On avait pris la visite guidée **« Noël des animaux »**, le thème de Noël de cette année (le château change de thème chaque année).
+
+Départ dans la **chapelle Saint-Hubert** : crèche napolitaine et tombe de Léonard. Dans la pierre de **tuffeau**, les frises sous la voûte fourmillent de petits animaux — serpents et singes mêlés aux rinceaux (parfois une petite scène, comme un serpent et une grenouille), grenouilles, salamandres, insectes, oiseaux… Clin d’œil à saint Hubert : bois de cerf sur la flèche, scène de chasse / conversion sur le linteau d’entrée, gargouilles.
+
+La visite guidée dure environ **1 h 30** — très intéressante. Deux histoires marquantes :
+
+- **Zarafa** — Attention au raccourci fréquent : la girafe offerte en **1826** par Méhémet Ali à **Charles X** (débarquée à Marseille, puis **880 km** à pied vers Paris via Lyon et Auxerre) **n'est jamais passée par Amboise**. Le lien vient d'un **hommage récent** pour le bicentenaire (**1826–2026**) : une sculpture monumentale (~**600 kg**, François Sueur et Jérôme Garreau) installée au château pour les fêtes de fin d'année. Amboise a déjà les girafes en métal de **Fred Chabot** sur le quai Charles-de-Gaulle — ce qui entretient la confusion.
+- **François Ier et le sanglier** — Une sculpture métallique de sanglier fait partie de la mise en scène animalière. Elle rappelle un épisode de **1515** à Amboise : lors des noces du duc de Lorraine, un sanglier lâché dans la cour pour divertir l'assemblée s'échappe, sème la panique dans le palais, et le jeune **François Ier** l'affronte et le tue d'un coup d'épée devant la cour.
+
+Après : déambulation dans les jardins, le buste de Léonard de Vinci, les jardins napolitains, puis retour en centre-ville.
+
+On prend possession de l’appartement **une heure avant** le check-in officiel : le **Logis Ambacia** — voir [hébergements](#hebergements).
+
+Une fois installés, direction le **Clos Lucé** pour une visite guidée à **16 h**. Un peu en avance : premier tour dans les jardins, puis visite guidée (~1 h) dans les pièces du Clos Lucé.
+
+Ensuite, direction **Tours** pour les **marchés de Noël** — trois sites un peu dispersés dans le centre :
+
+- **Boulevard Heurteloup** — marché généraliste
+- **Place de la Résistance** — artisanat et créateurs locaux
+- **Place Anatole-France** — **Village Gourmand** (bords de Loire)
+
+Les magasins restent ouverts en continu jusqu’à **20 h**. Dîner au Village Gourmand, avec un jus de pomme chaud épicé.
+
+### Jour 2 : Chambord (et Cheverny l’après-midi)
+
+Petit-déjeuner à l’appart, avec une bonne **cougnole de mamie** (miam). Direction **Chambord** — domaine impressionnant. Stationnement : **P0**, **P1** et **P2** ; le **P2** est le plus éloigné, mais offre une belle vue sur le château.
+
+On avait réservé le **théâtre** sur le thème de **Gargantua**, après avoir hésité avec une visite guidée. Les deux sont possibles si vous avez le temps — pas notre cas, avec **Cheverny** l’après-midi. Le spectacle est plutôt jeune public, mais ça plonge bien dans l’ambiance des banquets festifs, thème de Noël de Chambord : **Gargantua**, **Gargamelle** (sa mère), **Pantagruel**… l’univers de **Rabelais**. Environ **1 h**.
+
+Ensuite, visite autonome du château. Amusement possible : se croiser… ou pas… dans l’escalier à **double hélice**. Les pièces sont bien décorées (sapins, tablées). Chambord impressionne par sa taille, sa hauteur, ses plafonds — et il y fait **froid** (impossible à chauffer). On monte aussi aux **terrasses** : vue sur les jardins et le domaine alentour.
+
+Ensuite, direction **Cheverny** — château familial habité depuis plus de **six siècles** (famille de Vibraye), intérieurs parmi les mieux conservés du Val. Hergé s’en est inspiré pour **Moulinsart** (Tintin) ; expo *Les Secrets de Moulinsart* sur place. En saison, décors et illuminations de Noël dans le château et les jardins.
+
+Soirée au **marché de Noël de Blois** (village / *Des Lyres d’hiver*, côté château). On se gare au **parking de la bibliothèque** (Abbé-Grégoire / Halle aux Grains, place Jean Jaurès).
+
+### Jour 3 : Chenonceau — puis retour
+
+Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pour Noël **2026**, thème **« Noëls et traditions du monde »** : décors floraux de **Jean-François Boucher** (Meilleur Ouvrier de France) et de l’Atelier floral du château.
+
+Parcours notable :
+- **Grande Galerie** (sur le Cher) — ambiance salle de bal viennoise
+- Traditions évoquées dans les pièces : Grande-Bretagne, Allemagne, Japon, Islande, Amériques…
+- **Cuisines** (dans les piles du pont) — Inde et épices, Provence et treize desserts, Alsace (kouglofs, bretzels…)
+
+Puis retour — histoire de préparer le réveillon.
+
+## Hôtels / maisons d’hôtes {#hebergements}
+
+- **Logis Ambacia** (Amboise) — duplex **3★** au cœur du centre historique, vue sur le château royal ; jusqu’à **6** personnes. Rénové avec soin par un jeune couple : charme de l’ancien + confort moderne. Château, Clos Lucé, commerces et bords de Loire à pied · [logisambacia.com](https://logisambacia.com/)
 - **Le Clos du Château** (Amboise) — à ~150 m du château royal · [clos-du-chateau.com](https://www.clos-du-chateau.com/)
 - **La Maison d'Amboise** — à ~700 m du château, parking privé · [maisondamboise.fr](https://maisondamboise.fr/)
 
+## Ce qu’on n’a pas fait
+
+- **[Rochecorbon](https://www.petitescitesdecaractere.com/cites/rochecorbon/)** — Petite Cité de Caractère entre Amboise et Tours (~**20 km**), coteaux de tuffeau ; arrêt possible à la maison mère de [Terre Exotique](https://www.terreexotique.fr/about-us) (épices).
+- **[Domaine Bourillon Dorléans](https://www.bourillon.com/visiter-notre-cave/)** (Vouvray) — visite de caves troglodytes en tuffeau, galeries sculptées + dégustation.
+
 ## À compléter
 
-- Itinéraire jour par jour
+- Détails Clos Lucé (visite guidée)
 - Autres hébergements (Blois, Tours, Saumur…)
 - Restaurants testés
 - Liens utiles (pass châteaux, vélo Loire à Vélo, horaires)
