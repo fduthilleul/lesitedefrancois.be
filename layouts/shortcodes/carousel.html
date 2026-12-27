@@ -6,6 +6,10 @@
 {{ $interval := default "5000" (.Get "interval") }}
 {{ $duration := default "500" (.Get "duration") }}
 {{ $ride := default "carousel" (.Get "ride") }}
+{{/* cover = crop to fill (default) ; contain = full photo, no crop */}}
+{{ $fit := default "cover" (.Get "fit") }}
+{{ $fitClass := cond (eq $fit "contain") "object-contain" "object-cover" }}
+{{ $frameBg := cond (eq $fit "contain") "bg-neutral-900/10 dark:bg-neutral-900/40" "" }}
 
 {{ $page := .Page.Resources }}
 {{ $imagesTemp := .Get "images" }}
@@ -88,10 +92,10 @@
       data-twe-carousel-item
       style="transition-duration: {{ $duration }}ms;"
       {{ if eq $index 0 }}data-twe-carousel-active{{ end }}>
-        <div class="single_hero_background relative overflow-hidden" style="aspect-ratio: {{ $aspectx }} / {{ $aspecty }};">
+        <div class="single_hero_background relative overflow-hidden {{ $frameBg }}" style="aspect-ratio: {{ $aspectx }} / {{ $aspecty }};">
           <img
             src="{{ $resource.RelPermalink }}"
-            class="block absolute top-0 object-cover w-full h-full not-prose nozoom"
+            class="block absolute inset-0 {{ $fitClass }} w-full h-full not-prose nozoom"
             alt="carousel image {{ add $index 1 }}">
         </div>
         {{ if or $caption $captionsParam }}

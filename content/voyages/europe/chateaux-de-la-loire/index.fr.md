@@ -277,23 +277,11 @@ La visite guidée dure environ **1 h 30** — très intéressante. Deux histoire
 - **Zarafa** — Attention au raccourci fréquent : la girafe offerte en **1826** par Méhémet Ali à **Charles X** (débarquée à Marseille, puis **880 km** à pied vers Paris via Lyon et Auxerre) **n'est jamais passée par Amboise**. Le lien vient d'un **hommage récent** pour le bicentenaire (**1826–2026**) : une sculpture monumentale (~**600 kg**, François Sueur et Jérôme Garreau) installée au château pour les fêtes de fin d'année. Amboise a déjà les girafes en métal de **Fred Chabot** sur le quai Charles-de-Gaulle — ce qui entretient la confusion.
 - **François Ier et le sanglier** — Une sculpture métallique de sanglier fait partie de la mise en scène animalière. Elle rappelle un épisode de **1515** à Amboise : lors des noces du duc de Lorraine, un sanglier lâché dans la cour pour divertir l'assemblée s'échappe, sème la panique dans le palais, et le jeune **François Ier** l'affronte et le tue d'un coup d'épée devant la cour.
 
-{{< gallery >}}
-  {{< figure src="images/amboise-girafe.jpeg" alt="Sculpture de girafe" caption="Girafe" figureClass="grid-w33" >}}
-  {{< figure src="images/amboise-girafe-spain.jpeg" alt="Sculpture de girafe" caption="Girafe" figureClass="grid-w33" >}}
-  {{< figure src="images/amboise-cerf.jpeg" alt="Sculpture de cerf" caption="Cerf" figureClass="grid-w33" >}}
-  {{< figure src="images/amboise-autruche.jpeg" alt="Sculpture d'autruche" caption="Autruche" figureClass="grid-w33" >}}
-  {{< figure src="images/amboise-flamands.jpeg" alt="Flamants" caption="Flamants" figureClass="grid-w33" >}}
-  {{< figure src="images/amboise-rat-debout.jpeg" alt="Rat debout" caption="Rat" figureClass="grid-w33" >}}
-{{< /gallery >}}
+{{< carousel images="{images/amboise-girafe.jpeg,images/amboise-girafe-spain.jpeg,images/amboise-cerf.jpeg,images/amboise-autruche.jpeg,images/amboise-flamands.jpeg,images/amboise-rat-debout.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{amboise-girafe.jpeg:Girafe,amboise-girafe-spain.jpeg:Girafe,amboise-cerf.jpeg:Cerf,amboise-autruche.jpeg:Autruche,amboise-flamands.jpeg:Flamants,amboise-rat-debout.jpeg:Rat}" >}}
 
 Décors de Noël dans les salles :
 
-{{< gallery >}}
-  {{< figure src="images/amboise-cheminee.jpeg" alt="Cheminée décorée avec bûche" caption="Cheminée" figureClass="grid-w50" >}}
-  {{< figure src="images/amboise-cheminee-sapins.jpeg" alt="Cheminée et sapins" caption="Cheminée et sapins" figureClass="grid-w50" >}}
-  {{< figure src="images/amboise-sapin-suspendu.jpeg" alt="Sapin suspendu" caption="Sapin suspendu" figureClass="grid-w50" >}}
-  {{< figure src="images/amboise-decoration.jpeg" alt="Décoration de Noël" caption="Décoration" figureClass="grid-w50" >}}
-{{< /gallery >}}
+{{< carousel images="{images/amboise-cheminee.jpeg,images/amboise-cheminee-sapins.jpeg,images/amboise-sapin-suspendu.jpeg,images/amboise-decoration.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{amboise-cheminee.jpeg:Cheminée,amboise-cheminee-sapins.jpeg:Cheminée et sapins,amboise-sapin-suspendu.jpeg:Sapin suspendu,amboise-decoration.jpeg:Décoration}" >}}
 
 Après : déambulation dans les jardins, le buste de Léonard de Vinci, les jardins napolitains.
 
@@ -340,6 +328,10 @@ Parcours notable :
 - **Grande Galerie** (sur le Cher) — ambiance salle de bal viennoise
 - Traditions évoquées dans les pièces : Grande-Bretagne, Allemagne, Japon, Islande, Amériques…
 - **Cuisines** (dans les piles du pont) — Inde et épices, Provence et treize desserts, Alsace (kouglofs, bretzels…)
+
+Atelier **10 h 30** à la **Tour des Marques**, avec [Terre Exotique](https://www.terreexotique.fr/) : reconnaître les épices au nez, les associer et doser son propre curry — on repart avec son mélange. Dans le cadre de **« Noëls & traditions du monde »**.
+
+{{< figure src="images/chenonceau-atelier-curry.jpeg" alt="Table d'épices pour composer un curry" caption="Atelier curry — les constituants du mélange" >}}
 
 Puis retour — histoire de préparer le réveillon.
 
