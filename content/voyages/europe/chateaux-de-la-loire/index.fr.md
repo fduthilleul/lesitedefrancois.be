@@ -322,12 +322,39 @@ Soirée à Blois pour [*Des Lyres d’hiver*](https://hiver.blois.fr/) — villa
 
 ### Jour 3 : Chenonceau — puis retour
 
-Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pour Noël **2026**, thème **« Noëls et traditions du monde »** : décors floraux de **Jean-François Boucher** (Meilleur Ouvrier de France) et de l’Atelier floral du château.
+Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pour Noël **2026**, thème **« Noëls & traditions du monde »** : décors floraux de **Jean-François Boucher** (Meilleur Ouvrier de France) et de l’Atelier floral du château. Chaque pièce raconte un Noël ailleurs.
 
-Parcours notable :
-- **Grande Galerie** (sur le Cher) — ambiance salle de bal viennoise
-- Traditions évoquées dans les pièces : Grande-Bretagne, Allemagne, Japon, Islande, Amériques…
-- **Cuisines** (dans les piles du pont) — Inde et épices, Provence et treize desserts, Alsace (kouglofs, bretzels…)
+**Rez-de-chaussée**
+- Entrée du château
+- Salle des gardes
+- Chapelle — Laponie
+- Chambre de Diane de Poitiers — Islande
+- Cabinet vert — Mexique
+- Grande Galerie — Vienne
+- Cuisines — Orient / Inde (épices)
+- Cuisines — Provence
+- Cuisines — Alsace
+- Salon François Ier — Espagne
+- Salon Louis XIV — Chine
+
+{{< carousel images="{images/chenonceau-laponie-chapelle.jpeg,images/chenonceau-laponie.jpeg,images/chenonceau-laponie-2.jpeg,images/chenonceau-laponie-creche.jpeg,images/chenonceau-islande-1.jpeg,images/chenonceau-islande-2.jpeg,images/chenonceau-islande-3.jpeg,images/chenonceau-mexique-1.jpeg,images/chenonceau-mexique-2.jpeg,images/chenonceau-galerie-1.jpeg,images/chenonceau-galerie-2.jpeg,images/chenonceau-galerie-3.jpeg,images/chenonceau-galerie-4.jpeg,images/chenonceau-galerie-5.jpeg,images/chenonceau-galerie-6.jpeg,images/chenonceau-galerie-7.jpeg,images/chenonceau-galerie-detail.jpeg,images/chenonceau-orient-1.jpeg,images/chenonceau-orient-2.jpeg,images/chenonceau-orient-3.jpeg,images/chenonceau-orient-4.jpeg,images/chenonceau-orient-5.jpeg,images/chenonceau-alsace-1.jpeg,images/chenonceau-alsace-2.jpeg,images/chenonceau-espagne.jpeg,images/chenonceau-espagne-sapin.jpeg,images/chenonceau-espagne-table.jpeg,images/chenonceau-chine-1.jpeg,images/chenonceau-chine-2.jpeg,images/chenonceau-chine-3.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-laponie-chapelle.jpeg:Chapelle — Laponie,chenonceau-laponie.jpeg:Chapelle — Laponie,chenonceau-laponie-2.jpeg:Chapelle — Laponie,chenonceau-laponie-creche.jpeg:Chapelle — crèche,chenonceau-islande-1.jpeg:Chambre de Diane — Islande,chenonceau-islande-2.jpeg:Chambre de Diane — Islande,chenonceau-islande-3.jpeg:Chambre de Diane — Islande,chenonceau-mexique-1.jpeg:Cabinet vert — Mexique,chenonceau-mexique-2.jpeg:Cabinet vert — Mexique,chenonceau-galerie-1.jpeg:Grande Galerie — Vienne,chenonceau-galerie-2.jpeg:Grande Galerie — Vienne,chenonceau-galerie-3.jpeg:Grande Galerie — Vienne,chenonceau-galerie-4.jpeg:Grande Galerie — Vienne,chenonceau-galerie-5.jpeg:Grande Galerie — Vienne,chenonceau-galerie-6.jpeg:Grande Galerie — Vienne,chenonceau-galerie-7.jpeg:Grande Galerie — Vienne,chenonceau-galerie-detail.jpeg:Grande Galerie — détail,chenonceau-orient-1.jpeg:Cuisines — Orient,chenonceau-orient-2.jpeg:Cuisines — Orient,chenonceau-orient-3.jpeg:Cuisines — Orient,chenonceau-orient-4.jpeg:Cuisines — Orient,chenonceau-orient-5.jpeg:Cuisines — Orient,chenonceau-alsace-1.jpeg:Cuisines — Alsace,chenonceau-alsace-2.jpeg:Cuisines — Alsace,chenonceau-espagne.jpeg:Salon François Ier — Espagne,chenonceau-espagne-sapin.jpeg:Salon François Ier — Espagne,chenonceau-espagne-table.jpeg:Salon François Ier — Espagne,chenonceau-chine-1.jpeg:Salon Louis XIV — Chine,chenonceau-chine-2.jpeg:Salon Louis XIV — Chine,chenonceau-chine-3.jpeg:Salon Louis XIV — Chine}" >}}
+
+**1er étage**
+- Vestibule Katherine Briçonnet — Belgique
+- Galerie Médicis — Amérique
+- Chambre des Cinq Reines — Norvège
+- Chambre de Catherine de Médicis — Écosse
+- Cabinet d’estampes — Japon
+
+{{< carousel images="{images/chenonceau-belgique-1.jpeg,images/chenonceau-norvege-1.jpeg,images/chenonceau-norvege-2.jpeg,images/chenonceau-japon.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-belgique-1.jpeg:Vestibule Katherine Briçonnet — Belgique,chenonceau-norvege-1.jpeg:Chambre des Cinq Reines — Norvège,chenonceau-norvege-2.jpeg:Chambre des Cinq Reines — Norvège,chenonceau-japon.jpeg:Cabinet d’estampes — Japon}" >}}
+
+**2e étage**
+- Chambre de César de Vendôme — Allemagne
+- Chambre de Gabrielle d’Estrées — Danemark
+- Vestibule Bourbon-Vendôme
+- Chambre de Louise de Lorraine — Pologne
+
+{{< carousel images="{images/chenonceau-danemark-1.jpeg,images/chenonceau-bourbon-1.jpeg,images/chenonceau-bourbon-2.jpeg,images/chenonceau-bourbon-3.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-danemark-1.jpeg:Chambre de Gabrielle d’Estrées — Danemark,chenonceau-bourbon-1.jpeg:Vestibule Bourbon-Vendôme,chenonceau-bourbon-2.jpeg:Vestibule Bourbon-Vendôme,chenonceau-bourbon-3.jpeg:Vestibule Bourbon-Vendôme}" >}}
 
 Atelier **10 h 30** à la **Tour des Marques**, avec [Terre Exotique](https://www.terreexotique.fr/) : reconnaître les épices au nez, les associer et doser son propre curry — on repart avec son mélange. Dans le cadre de **« Noëls & traditions du monde »**.
 
