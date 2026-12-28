@@ -93,10 +93,19 @@
       style="transition-duration: {{ $duration }}ms;"
       {{ if eq $index 0 }}data-twe-carousel-active{{ end }}>
         <div class="single_hero_background relative overflow-hidden {{ $frameBg }}" style="aspect-ratio: {{ $aspectx }} / {{ $aspecty }};">
+          {{ $disableOpt := $.Site.Params.disableImageOptimization | default false }}
+          {{ $img := $resource }}
+          {{ if and (not $disableOpt) (ne $resource.MediaType.SubType "svg") }}
+            {{ $img = $resource.Resize "1280x q75" }}
+          {{ end }}
           <img
-            src="{{ $resource.RelPermalink }}"
+            src="{{ $img.RelPermalink }}"
             class="block absolute inset-0 {{ $fitClass }} w-full h-full not-prose nozoom"
-            alt="carousel image {{ add $index 1 }}">
+            alt="carousel image {{ add $index 1 }}"
+            {{ if eq $index 0 }}loading="eager"{{ else }}loading="lazy"{{ end }}
+            decoding="async"
+            {{ with $img.Width }}width="{{ . }}"{{ end }}
+            {{ with $img.Height }}height="{{ . }}"{{ end }}>
         </div>
         {{ if or $caption $captionsParam }}
         <figcaption

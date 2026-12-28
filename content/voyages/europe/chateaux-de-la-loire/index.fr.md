@@ -318,6 +318,28 @@ Ensuite, visite autonome du château. Amusement possible : se croiser… ou pas�
 
 Ensuite, direction **Cheverny** — château familial habité depuis plus de **six siècles** (famille de Vibraye), intérieurs parmi les mieux conservés du Val. Hergé s’en est inspiré pour **Moulinsart** (Tintin) ; expo *Les Secrets de Moulinsart* sur place. En saison, décors et illuminations de Noël dans le château et les jardins.
 
+Pas d’achat de billets à l’avance : on fait la file à l’entrée. Dès l’accueil, on est dans l’ambiance Tintin — **Nestor** passe le plumeau.
+
+{{< figure src="images/cheverny-tintin-accueil.jpeg" alt="Accueil Tintin à Cheverny avec Nestor" caption="Accueil — Nestor au plumeau" >}}
+
+Devant le château, déco de Noël : deux grandes tables de banquet dressées (assiettes dorées, boules de Noël), chalets… L’extérieur met déjà dans l’ambiance avant d’entrer dans les salles.
+
+{{< carousel images="{images/cheverny-exterieur-1.jpeg,images/cheverny-exterieur-2.jpeg,images/cheverny-exterieur-3.jpeg,images/cheverny-exterieur-4.jpeg}" aspectRatio="4-3" fit="contain" ride="false" captions="{cheverny-exterieur-1.jpeg:Extérieur — déco de Noël,cheverny-exterieur-2.jpeg:Livre géant et château,cheverny-exterieur-3.jpeg:Tables de banquet,cheverny-exterieur-4.jpeg:Assiettes dorées et boules de Noël}" >}}
+
+{{< figure src="images/cheverny-exterieur-5.jpeg" alt="Tables de banquet devant Cheverny" caption="Cheverny — tables de banquet" >}}
+
+À l’intérieur, les salles sont richement meublées — et habillées pour Noël.
+
+{{< carousel images="{images/cheverny-interieur-landscape-1.jpeg,images/cheverny-interieur-landscape-2.jpeg,images/cheverny-interieur-landscape-3.jpeg,images/cheverny-interieur-landscape-4.jpeg}" aspectRatio="4-3" fit="contain" ride="false" >}}
+
+Détails des pièces et des décors de Noël :
+
+{{< carousel images="{images/cheverny-interieur-portrait-1.jpeg,images/cheverny-interieur-portrait-2.jpeg,images/cheverny-interieur-portrait-3.jpeg,images/cheverny-interieur-portrait-4.jpeg,images/cheverny-interieur-portrait-5.jpeg,images/cheverny-interieur-portrait-6.jpeg,images/cheverny-interieur-portrait-7.jpeg,images/cheverny-interieur-portrait-8.jpeg,images/cheverny-interieur-portrait-9.jpeg,images/cheverny-interieur-portrait-10.jpeg,images/cheverny-interieur-portrait-11.jpeg,images/cheverny-interieur-portrait-12.jpeg,images/cheverny-interieur-portrait-13.jpeg}" aspectRatio="3-4" fit="contain" ride="false" >}}
+
+Expo Tintin / Moulinsart :
+
+{{< carousel images="{images/cheverny-tintin-2.jpeg,images/cheverny-tintin-3.jpeg,images/cheverny-tintin-4.jpeg,images/cheverny-tintin-5.jpeg,images/cheverny-tintin-6.jpeg,images/cheverny-tintin-7.jpeg,images/cheverny-tintin-8.jpeg,images/cheverny-tintin-9.jpeg,images/cheverny-tintin-10.jpeg,images/cheverny-tintin-11.jpeg,images/cheverny-tintin-12.jpeg}" aspectRatio="3-4" fit="contain" ride="false" >}}
+
 Soirée à Blois pour [*Des Lyres d’hiver*](https://hiver.blois.fr/) — village de Noël et carrousel **place du Château**, grande roue… On se gare au **parking de la bibliothèque** (Abbé-Grégoire / Halle aux Grains, place Jean Jaurès).
 
 ### Jour 3 : Chenonceau — puis retour

@@ -1,0 +1,38 @@
+{{ $id := delimit (slice "gallery" (partial "functions/uid.html" .)) "-" -}}
+{{ $content := .Inner -}}
+{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
+
+{{/* Prefer resized versions when gallery rewrites img src from nested figures. */}}
+{{ range findRE `<img\s+[^>]*>` $content -}}
+  {{ $imgTag := . -}}
+  {{ with findRESubmatch `src=['"]([^'"]+)['"]` $imgTag -}}
+    {{ $srcAttr := index (index . 0) 0 -}}
+    {{ $srcValue := index (index . 0) 1 -}}
+    {{ $srcValueFinal := $srcValue -}}
+
+    {{ if or (hasPrefix $srcValue "http://") (hasPrefix $srcValue "https://") -}}
+      {{ with resources.GetRemote $srcValue -}}{{ $srcValueFinal = .RelPermalink -}}{{ end -}}
+    {{ else -}}
+      {{ $resource := false -}}
+      {{ with $.Page.Resources.GetMatch $srcValue -}}{{ $resource = . -}}{{ end -}}
+      {{ if not $resource -}}
+        {{ with resources.GetMatch $srcValue -}}{{ $resource = . -}}{{ end -}}
+      {{ end -}}
+      {{ with $resource -}}
+        {{ if or $disableImageOptimization (eq .MediaType.SubType "svg") -}}
+          {{ $srcValueFinal = .RelPermalink -}}
+        {{ else -}}
+          {{ $srcValueFinal = (.Resize "800x q75").RelPermalink -}}
+        {{ end -}}
+      {{ end -}}
+    {{ end -}}
+
+    {{ $newTag := replace $imgTag $srcAttr (printf `src="%s"` $srcValueFinal) -}}
+    {{ $content = replace $content $imgTag $newTag -}}
+  {{ end -}}
+{{ end -}}
+
+{{ if not .Parent }}<div class="width-patch"></div>{{ end }}
+<div id="{{- $id -}}" class="gallery">
+  {{ $content | safeHTML -}}
+</div>
