@@ -322,7 +322,9 @@ Soirée à Blois pour [*Des Lyres d’hiver*](https://hiver.blois.fr/) — villa
 
 ### Jour 3 : Chenonceau — puis retour
 
-Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pour Noël **2026**, thème **« Noëls & traditions du monde »** : décors floraux de **Jean-François Boucher** (Meilleur Ouvrier de France) et de l’Atelier floral du château. Chaque pièce raconte un Noël ailleurs.
+Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pour Noël **2026**, thème **« Noëls & traditions du monde »** : décors floraux de **Jean-François Boucher** (Meilleur Ouvrier de France) et de l’Atelier floral du château. Chaque pièce raconte un Noël ailleurs. Guide de visite : [PDF](brochure-chenonceau-guide-visite-FR.pdf).
+
+{{< carousel images="{images/chenonceau-entree.jpeg,images/chenonceau-entree-2.jpeg,images/chenonceau-entree-porte.jpeg,images/chenonceau-tour-des-marques.jpeg,images/chenonceau-vue-parterre-diane.jpeg,images/chenonceau-vue-jardin-catherine.jpeg,images/chenonceau-vue-jardin-catherine-2.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-entree.jpeg:Entrée du château,chenonceau-entree-2.jpeg:Entrée du château,chenonceau-entree-porte.jpeg:Porte d’entrée,chenonceau-tour-des-marques.jpeg:Tour des Marques,chenonceau-vue-parterre-diane.jpeg:Vue depuis le parterre de Diane,chenonceau-vue-jardin-catherine.jpeg:Vue depuis le jardin de Catherine,chenonceau-vue-jardin-catherine-2.jpeg:Vue depuis le jardin de Catherine}" >}}
 
 **Rez-de-chaussée**
 - Entrée du château
@@ -354,11 +356,14 @@ Direction **Chenonceau**, le « château des Dames » jeté sur le **Cher**. Pou
 - Vestibule Bourbon-Vendôme
 - Chambre de Louise de Lorraine — Pologne
 
-{{< carousel images="{images/chenonceau-danemark-1.jpeg,images/chenonceau-bourbon-1.jpeg,images/chenonceau-bourbon-2.jpeg,images/chenonceau-bourbon-3.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-danemark-1.jpeg:Chambre de Gabrielle d’Estrées — Danemark,chenonceau-bourbon-1.jpeg:Vestibule Bourbon-Vendôme,chenonceau-bourbon-2.jpeg:Vestibule Bourbon-Vendôme,chenonceau-bourbon-3.jpeg:Vestibule Bourbon-Vendôme}" >}}
+{{< carousel images="{images/chenonceau-allemagne.jpeg,images/chenonceau-danemark-1.jpeg,images/chenonceau-bourbon-3.jpeg}" aspectRatio="3-4" fit="contain" ride="false" captions="{chenonceau-allemagne.jpeg:Chambre de César de Vendôme — Allemagne,chenonceau-danemark-1.jpeg:Chambre de Gabrielle d’Estrées — Danemark,chenonceau-bourbon-3.jpeg:Vestibule Bourbon-Vendôme}" >}}
 
 Atelier **10 h 30** à la **Tour des Marques**, avec [Terre Exotique](https://www.terreexotique.fr/) : reconnaître les épices au nez, les associer et doser son propre curry — on repart avec son mélange. Dans le cadre de **« Noëls & traditions du monde »**.
 
-{{< figure src="images/chenonceau-atelier-curry.jpeg" alt="Table d'épices pour composer un curry" caption="Atelier curry — les constituants du mélange" >}}
+{{< gallery >}}
+  {{< figure src="images/chenonceau-tour-des-marques.jpeg" alt="Tour des Marques vue de l’extérieur" caption="Tour des Marques" figureClass="grid-w50" >}}
+  {{< figure src="images/chenonceau-atelier-curry.jpeg" alt="Table d'épices pour composer un curry" caption="Atelier curry — les constituants du mélange" figureClass="grid-w50" >}}
+{{< /gallery >}}
 
 Puis retour — histoire de préparer le réveillon.
 
