@@ -42,19 +42,25 @@
   weight = 2
 
 [[main]]
+  name = "Museums & Exhibitions"
+  parent = "Outings"
+  pageRef = "sorties/musees-expos"
+  weight = 3
+
+[[main]]
   name = "Events"
   parent = "Outings"
   pageRef = "sorties/evenements"
-  weight = 3
+  weight = 4
 
 [[main]]
   name = "Parks"
   parent = "Outings"
   pageRef = "sorties/parcs"
-  weight = 4
+  weight = 5
 
 [[main]]
   name = "Food & Drinks"
   parent = "Outings"
   pageRef = "sorties/boire-manger"
-  weight = 5
+  weight = 6
